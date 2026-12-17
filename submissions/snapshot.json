@@ -3,22 +3,26 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:34:13Z",
+  "generated_at": "2026-12-17T09:46:12Z",
   "installation_id": "90706695-9f62-457c-9b56-bd56180aaf01",
   "integrity_flags": [],
-  "log_head_hash": "c117ba9f2755a02bc60df0e6bf05e0ee9b11096018f47cde9a6361b7fea8f945",
-  "log_head_seq": 12,
-  "previous_commit": "e5fa92ddae7edb236f50f68db452fc278444c7cd",
-  "previous_snapshot_hash": "ca7b5db808c8c320a6e7ca6e2b6406c450947306ee7481d6ef4799b366bc2dd6",
+  "log_head_hash": "6d83b01abcefa5871b2736ef03a4824e73ed1fbca213a99081b79ee5097d35ac",
+  "log_head_seq": 22,
+  "previous_commit": "f99c03f436e4769b77074940fb51ae6aebe0833d",
+  "previous_snapshot_hash": "ad8db6082e59efb555334a9f0d17aab58a90cca4c0b5121234fbe993fedfed4f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "599c9143-e11a-4ac3-b760-f47ad0f5bf81",
+  "snapshot_id": "d8bd9839-60e5-4c33-8258-7d9daba484d3",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-17T08:13:33Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-17T09:46:10Z",
+        "id": "independent_thinker"
       }
     ],
     "modules": [
@@ -80,9 +84,12 @@
           },
           {
             "activity_id": "m1-library-step1",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 10,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-match-words",
@@ -145,7 +152,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 10,
+        "activities_passed": 11,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m1-classes-objects"
@@ -647,7 +654,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 59
+    "xp_total": 65
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
