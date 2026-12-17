@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:31:43Z",
+  "generated_at": "2026-12-17T08:34:13Z",
   "installation_id": "90706695-9f62-457c-9b56-bd56180aaf01",
   "integrity_flags": [],
-  "log_head_hash": "da3b5876c9892221860a2e3ba2ce9bb655da172be9a7c423aa6f7e3346b1d7b3",
-  "log_head_seq": 9,
-  "previous_commit": "f041486850066325594bf3362ac07bb1bc3a3eb3",
-  "previous_snapshot_hash": "f254b3824fff1aa18602bf73f94f06c858f41bbf859db4d18407218e391dcc3a",
+  "log_head_hash": "c117ba9f2755a02bc60df0e6bf05e0ee9b11096018f47cde9a6361b7fea8f945",
+  "log_head_seq": 12,
+  "previous_commit": "e5fa92ddae7edb236f50f68db452fc278444c7cd",
+  "previous_snapshot_hash": "ca7b5db808c8c320a6e7ca6e2b6406c450947306ee7481d6ef4799b366bc2dd6",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "4c596edd-019e-46b7-9580-4d50f8227df4",
+  "snapshot_id": "599c9143-e11a-4ac3-b760-f47ad0f5bf81",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -26,9 +26,12 @@
         "activities": [
           {
             "activity_id": "m1-bank-account",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 3,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-check-call",
@@ -142,7 +145,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m1-classes-objects"
@@ -644,9 +647,10 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 54
+    "xp_total": 59
   },
   "work_files": [
+    "work/m1-classes-objects/m1-bank-account.py",
     "work/m1-classes-objects/m1-fix-self.py",
     "work/m1-classes-objects/m1-rectangle.py"
   ]
